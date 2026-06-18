@@ -1,10 +1,10 @@
 # GraphRAG — RAG + Knowledge Graphs
 
-A curated reference on **GraphRAG** (Graph-based Retrieval-Augmented Generation): how knowledge graphs, vector search, and LLM orchestration combine to improve reasoning over connected, private, and multi-document corpora.
-
-This repository collects foundational papers, vendor research, and a deep-dive report on production GraphRAG systems as they stand in 2025–2026.
+**GraphRAG** (Graph-based Retrieval-Augmented Generation): how knowledge graphs, vector search, and LLM orchestration combine to improve reasoning over connected, private, and multi-document corpora.
 
 See **[ARCHITECTURE.md](ARCHITECTURE.md)** for detailed Mermaid diagrams of indexing pipelines, query modes, deployment patterns, and component stacks.
+
+**Note: you should understand what RAG is before you go through this**
 
 ---
 
